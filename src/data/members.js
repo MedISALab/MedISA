@@ -403,5 +403,13 @@ export const members = [
     group: null
   },
 
-
+  { 
+    name: "Parneeka Makde", 
+    program: "B.Tech CS (2024)", 
+    research: "Affordable MRI synthesis", 
+    description: "My research focuses on developing physics-informed and multi-domain deep learning frameworks for accelerated volumetric Magnetic Resonance Imaging (MRI). We aim to reconstruct high-fidelity, artifact-free anatomical images from rapid, sparsely sampled, and noise-degraded acquisitions without sacrificing diagnostic precision.",
+    github:"https://github.com/pmakde",
+    portfolio: null,
+    group: null
+  },
 ];
