@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.28682cdf.css",
-    "main.js": "./static/js/main.3d7490e3.js",
+    "main.js": "./static/js/main.5b3e458b.js",
     "static/js/453.73239b16.chunk.js": "./static/js/453.73239b16.chunk.js",
     "static/media/Avadhut Eknath Kabadi.png": "./static/media/Avadhut Eknath Kabadi.69dce48e96325853c85b.png",
     "static/media/highlight-img.png": "./static/media/highlight-img.491615534ff7ad7df336.png",
@@ -10,7 +10,8 @@
     "static/media/new_logo.png": "./static/media/new_logo.b71948a2d25dce86d1cc.png",
     "static/media/Satvik_Sept_2026.jpg": "./static/media/Satvik_Sept_2026.de1a49d6113cfa40a4ca.jpg",
     "static/media/Outing_2026.jpg": "./static/media/Outing_2026.4fb451bf76eba6dc56f5.jpg",
-    "static/media/Parneeka Prakash Makde.png": "./static/media/Parneeka Prakash Makde.4acf32f768754dbdb135.png",
+    "static/media/Ali Asad Quasim.jpeg": "./static/media/Ali Asad Quasim.a5a941e2fdd84019c8e4.jpeg",
+    "static/media/Parneeka Makde.png": "./static/media/Parneeka Makde.4acf32f768754dbdb135.png",
     "static/media/Harsh Parashar.jpeg": "./static/media/Harsh Parashar.4781624847aea9894493.jpeg",
     "static/media/KT_Jayant_Sir_last_day.jpg": "./static/media/KT_Jayant_Sir_last_day.585c1762e70911cf7d25.jpg",
     "static/media/Aditi Ashish Baheti.jpeg": "./static/media/Aditi Ashish Baheti.9cd7d5b039c5a65f009d.jpeg",
@@ -28,7 +29,6 @@
     "static/media/Rinku Sadh.jpg": "./static/media/Rinku Sadh.ebb6245085cbe7155071.jpg",
     "static/media/Suvadip Chakraborty.png": "./static/media/Suvadip Chakraborty.23e42814128197367606.png",
     "static/media/Keshava Chowdari Dabbara.jpeg": "./static/media/Keshava Chowdari Dabbara.5eea9a0717917d625cc6.jpeg",
-    "static/media/Ali Asad Quasim.jpeg": "./static/media/Ali Asad Quasim.1687f667fc75d2f3fee1.jpeg",
     "static/media/Sweta Srivastava.png": "./static/media/Sweta Srivastava.b6f03527a5da02ad15cc.png",
     "static/media/Prabhat Ranjan.jpeg": "./static/media/Prabhat Ranjan.6533561fc1293a532d07.jpeg",
     "static/media/Dinner_Apr_2026.jpg": "./static/media/Dinner_Apr_2026.f302748380171d7c6bb7.jpg",
@@ -71,11 +71,11 @@
     "static/media/nav-icon1.svg": "./static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
     "static/media/nav-icon2.svg": "./static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
     "main.28682cdf.css.map": "./static/css/main.28682cdf.css.map",
-    "main.3d7490e3.js.map": "./static/js/main.3d7490e3.js.map",
+    "main.5b3e458b.js.map": "./static/js/main.5b3e458b.js.map",
     "453.73239b16.chunk.js.map": "./static/js/453.73239b16.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.28682cdf.css",
-    "static/js/main.3d7490e3.js"
+    "static/js/main.5b3e458b.js"
   ]
 }
