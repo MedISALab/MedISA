@@ -4,7 +4,7 @@ export const members = [
     program: "M.Tech CSE (2024 - 2026)",
     currentDesignation: null, 
     research: "Medical Image Super-Resolution using Generative Models", 
-    description: "My research focuses on enhancing CT image quality using diffusion-based generative models. Building on prior work with 3D soft-quantized VQ-VAE, I aim to improve anatomical detail preservation while generating high-resolution, diagnostically reliable images.", 
+    description: "My research focuses on enhancing CT image quality. I aim to improve anatomical detail preservation while generating high-resolution, diagnostically reliable images.", 
     github: "https://github.com/NiveditaGuptaaa", 
     portfolio: null,
     group: "Image SuperResolution"
