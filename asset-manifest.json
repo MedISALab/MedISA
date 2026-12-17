@@ -1,13 +1,14 @@
 {
   "files": {
     "main.css": "./static/css/main.28682cdf.css",
-    "main.js": "./static/js/main.5b3e458b.js",
+    "main.js": "./static/js/main.a71aecce.js",
     "static/js/453.73239b16.chunk.js": "./static/js/453.73239b16.chunk.js",
     "static/media/Avadhut Eknath Kabadi.png": "./static/media/Avadhut Eknath Kabadi.69dce48e96325853c85b.png",
     "static/media/highlight-img.png": "./static/media/highlight-img.491615534ff7ad7df336.png",
     "static/media/banner-bg.png": "./static/media/banner-bg.f16606fcd783e158050c.png",
     "static/media/Varun Raskar.png": "./static/media/Varun Raskar.95895fa66e05bd021e95.png",
     "static/media/new_logo.png": "./static/media/new_logo.b71948a2d25dce86d1cc.png",
+    "static/media/Group Dinner May-2026.jpg": "./static/media/Group Dinner May-2026.e1b79a9a54560bd306cc.jpg",
     "static/media/Satvik_Sept_2026.jpg": "./static/media/Satvik_Sept_2026.de1a49d6113cfa40a4ca.jpg",
     "static/media/Outing_2026.jpg": "./static/media/Outing_2026.4fb451bf76eba6dc56f5.jpg",
     "static/media/Ali Asad Quasim.jpeg": "./static/media/Ali Asad Quasim.a5a941e2fdd84019c8e4.jpeg",
@@ -16,12 +17,15 @@
     "static/media/KT_Jayant_Sir_last_day.jpg": "./static/media/KT_Jayant_Sir_last_day.585c1762e70911cf7d25.jpg",
     "static/media/Aditi Ashish Baheti.jpeg": "./static/media/Aditi Ashish Baheti.9cd7d5b039c5a65f009d.jpeg",
     "static/media/supervisor.png": "./static/media/supervisor.d4c010e6d9a6d0b91c52.png",
+    "static/media/2026 Batch Outing to Jawai.jpg": "./static/media/2026 Batch Outing to Jawai.aef20230f233fae674e5.jpg",
     "static/media/Jayant Mahawar.jpg": "./static/media/Jayant Mahawar.b7b42cab516744074155.jpg",
     "static/media/Rakshith R Pai.png": "./static/media/Rakshith R Pai.faa8beaeb4f34bd342e8.png",
     "static/media/Shamiyana_2026.jpg": "./static/media/Shamiyana_2026.d0d8af88b6f16a44fcfd.jpg",
     "static/media/Akash Chatterjee.png": "./static/media/Akash Chatterjee.b20cee5db473f2a1ce3c.png",
     "static/media/Kali_Pahadi_Apr_2026.jpg": "./static/media/Kali_Pahadi_Apr_2026.12a9b49e40a1f2512052.jpg",
+    "static/media/PhD Thesis Defence - Jayant Mahawar - Group.jpg": "./static/media/PhD Thesis Defence - Jayant Mahawar - Group.fdc4aa70ea5b342fd82e.jpg",
     "static/media/Sougata Moi.png": "./static/media/Sougata Moi.6c6eed9bf10264e78163.png",
+    "static/media/PhD Thesis Defence - Jayant Mahawar - SRC.jpg": "./static/media/PhD Thesis Defence - Jayant Mahawar - SRC.e90f191552e809c578b6.jpg",
     "static/media/Krishna Thoriya.png": "./static/media/Krishna Thoriya.2026dfcc99fc275934b2.png",
     "static/media/Hrishita Das.jpeg": "./static/media/Hrishita Das.d66373a3e937c29e5f17.jpeg",
     "static/media/Radhasyam Nunna.jpeg": "./static/media/Radhasyam Nunna.462bdfccb8ff0b63f904.jpeg",
@@ -46,6 +50,7 @@
     "static/media/Advaith Moholkar.jpeg": "./static/media/Advaith Moholkar.6a60d3bf07c139883160.jpeg",
     "static/media/Vinamra Gupta.jpeg": "./static/media/Vinamra Gupta.0bf20b69c6782ada6e11.jpeg",
     "static/media/Jatin Pankaj Pahuja.jpg": "./static/media/Jatin Pankaj Pahuja.ed98f8d88eb5f8dce9bc.jpg",
+    "static/media/PhD Thesis Defence - Jayant Mahawar.jpg": "./static/media/PhD Thesis Defence - Jayant Mahawar.af018d205fe57ef552be.jpg",
     "static/media/Priya Barange.jpeg": "./static/media/Priya Barange.6070746423c159e084ac.jpeg",
     "static/media/Shoiab Shafi.jpeg": "./static/media/Shoiab Shafi.57d79f58331b25fa4282.jpeg",
     "static/media/Vidushi Mittal.jpg": "./static/media/Vidushi Mittal.c1926edb1155a4bc0aad.jpg",
@@ -71,11 +76,11 @@
     "static/media/nav-icon1.svg": "./static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
     "static/media/nav-icon2.svg": "./static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
     "main.28682cdf.css.map": "./static/css/main.28682cdf.css.map",
-    "main.5b3e458b.js.map": "./static/js/main.5b3e458b.js.map",
+    "main.a71aecce.js.map": "./static/js/main.a71aecce.js.map",
     "453.73239b16.chunk.js.map": "./static/js/453.73239b16.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.28682cdf.css",
-    "static/js/main.5b3e458b.js"
+    "static/js/main.a71aecce.js"
   ]
 }
