@@ -15,7 +15,7 @@
 //   description Longer text shown in the full-screen viewer.
 //   featured    true -> shown as a larger tile.
 //
-// Photos without a date are placed after dated ones, under "Undated".
+// Photos without a date are placed after dated ones, under "More Moments".
 
 export const galleryConfig = {
   // "newest" | "oldest" -> sort by date

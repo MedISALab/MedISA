@@ -112,7 +112,7 @@ export const groupPhotos = (photos, groupBy) => {
   const groups = new Map();
   photos.forEach((photo) => {
     let key = "undated";
-    let label = "Undated";
+    let label = "More Moments";
     if (photo.date) {
       if (groupBy === "month" && photo.date.month) {
         key = `${photo.date.year}-${photo.date.month}`;
@@ -126,7 +126,7 @@ export const groupPhotos = (photos, groupBy) => {
     groups.get(key).photos.push(photo);
   });
 
-  // Keep "Undated" at the end even when sorting manually
+  // Keep the undated group ("More Moments") at the end even when sorting manually
   const result = [...groups.values()];
   const undated = result.findIndex((g) => g.key === "undated");
   if (undated !== -1) result.push(result.splice(undated, 1)[0]);

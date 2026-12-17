@@ -84,15 +84,15 @@ describe("sortPhotos", () => {
 describe("groupPhotos", () => {
   const photos = sortPhotos(buildPhotos(entries, images), "newest");
 
-  test("groups by year with Undated last", () => {
+  test("groups by year with undated photos last", () => {
     const groups = groupPhotos(photos, "year");
-    expect(groups.map((g) => g.label)).toEqual(["2026", "2024", "Undated"]);
+    expect(groups.map((g) => g.label)).toEqual(["2026", "2024", "More Moments"]);
     expect(files(groups[1].photos)).toEqual(["a.jpg", "d.jpg"]);
   });
 
   test("groups by month", () => {
     const groups = groupPhotos(photos, "month");
-    expect(groups.map((g) => g.label)).toEqual(["October 2026", "May 2024", "Undated"]);
+    expect(groups.map((g) => g.label)).toEqual(["October 2026", "May 2024", "More Moments"]);
   });
 
   test("none returns a single unlabeled group", () => {
