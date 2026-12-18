@@ -1,4 +1,14 @@
 export const news = [
+   {
+    title: "PAC-CSE: Peer-Augmented Counterfactual Semantic Entropy for Hallucination Detection in Medical Visual Question Answering",
+    authors: ["Shoiab Shafi", "Angshuman Paul"],
+    year: 2027,
+    description: "​Existing hallucination detectors resample a single model, missing cases where it is confidently and consistently wrong. PAC-CSE solves this with a training-free framework that combines clean, visually perturbed, and paired peer responses via a role-weighted semantic distribution, scoring uncertainty and target–peer disagreement without needing labels, logits, hidden states, or attention maps. Across seven settings, it achieves the highest AUROC (up 6.5–20.6 points), AUPR, and AURAC, with statistically significant gains over all 21 baseline comparisons.",
+    published: "The Winter Conference on Applications of Computer Vision (WACV)"
+  }
+  
+];
+/* 
   {
     title: "Federated Chest X-ray Diagnosis under Label Heterogeneity via Disease-Aligned Prototype",
     authors: ["Obed Jamir", "Angshuman Paul"],
@@ -33,9 +43,7 @@ export const news = [
     year: 2026,
     description: "Differences in imaging modalities across institutions (e.g., MRI and CT) introduce significant challenges in deploying federated learning in real-world settings for medical image segmentation. To address this challenge, we propose FedMoSA, a robust federated framework for handling severe modality heterogeneity, where clients may be fully modality-disjoint. FedMoSA explicitly decouples modality-specific and modality-agnostic representation learning through the integration of specialized adapters and shared adapters within the image encoder of SAM(Segment Anything Model). To enable stable optimization under modality heterogeneity, we introduce modality-restricted aggregation for specialized adapters and modality-balanced aggregation for shared components. Furthermore, we incorporate a prototype-based alignment mechanism to promote consistent shared adapter representations across clients. We evaluate FedMoSA on publicly available multi-institution, multi-modal liver segmentation datasets under diverse federated configurations, including explicit generalizability testing. FedMoSA achieves up to +8.5 Dice improvement under fully modality-disjoint setting over state-of-the-art federated medical image segmentation methods, with a substantial reduction in inter-client performance variance.",
     published: "Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)"
-  }
-];
-/*  
+  },
   {
     title: "MPD-CXR: Diffusion Model with Multi-Perspective Semantic Conditioning for Chest X-Ray Synthesis from Report",
     authors: ["Avadhut Eknath Kabadi", "Angshuman Paul"],
