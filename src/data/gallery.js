@@ -57,6 +57,22 @@ export const gallery = [
     featured: true,
   },
   {
+    file: "PhD Thesis Defence - Jayant Mahawar - Group.jpg",
+    title: "Defence Jayant Mahawar",
+    date: "2026-05-05",
+    category: "Ph.D Defence",
+    description: "Group photo of our lab during the Ph.D Thesis Defence of Dr. Jayant Mahawar",
+    featured: true,
+  },
+  {
+    file: "PhD Thesis Defence - Jayant Mahawar - SRC.jpg",
+    title: "Defence Jayant Mahawar",
+    date: "2026-05-05",
+    category: "Ph.D Defence",
+    description: "SRC Members during the Ph.D Thesis Defence of Dr. Jayant Mahawar",
+    featured: true,
+  },
+  {
     file: "Dinner_Apr_2026.jpg",
     title: "Lab Group Dinner",
     date: "",
